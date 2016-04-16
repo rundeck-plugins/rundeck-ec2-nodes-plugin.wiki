@@ -1,4 +1,4 @@
 Q: what IAM permissions are required
-A: ec2:DescribeInstances
+A: ec2:DescribeInstances, refer https://github.com/rundeck-plugins/rundeck-ec2-nodes-plugin/issues/43
 
 
